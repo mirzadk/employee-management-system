@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Samuel Okafor (EMP-1009)
+This file is sample data created by the demo seeder.

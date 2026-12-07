@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Resume
+Employee: Tyler Nguyen (EMP-1025)
+This file is sample data created by the demo seeder.

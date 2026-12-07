@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Zoe Patel (EMP-1016)
+This file is sample data created by the demo seeder.

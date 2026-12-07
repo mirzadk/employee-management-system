@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Layla Hassan (EMP-1026)
+This file is sample data created by the demo seeder.

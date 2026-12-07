@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Ethan Clarke (EMP-1015)
+This file is sample data created by the demo seeder.

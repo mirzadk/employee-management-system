@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Victor Andersson (EMP-1031)
+This file is sample data created by the demo seeder.

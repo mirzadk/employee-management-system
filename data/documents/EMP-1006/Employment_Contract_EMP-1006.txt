@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Elena Vasquez (EMP-1006)
+This file is sample data created by the demo seeder.

@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Daniel Foster (EMP-1003)
+This file is sample data created by the demo seeder.

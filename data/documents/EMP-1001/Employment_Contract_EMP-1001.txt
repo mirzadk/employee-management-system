@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Alexander Whitmore (EMP-1001)
+This file is sample data created by the demo seeder.

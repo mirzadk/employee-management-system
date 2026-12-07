@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Jordan Hayes (EMP-1019)
+This file is sample data created by the demo seeder.

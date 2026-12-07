@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Chloe Dubois (EMP-1022)
+This file is sample data created by the demo seeder.

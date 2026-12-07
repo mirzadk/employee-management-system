@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Amara Nwosu (EMP-1014)
+This file is sample data created by the demo seeder.

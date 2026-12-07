@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Resume
+Employee: Mia Sullivan (EMP-1020)
+This file is sample data created by the demo seeder.

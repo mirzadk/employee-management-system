@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Hannah Kim (EMP-1012)
+This file is sample data created by the demo seeder.

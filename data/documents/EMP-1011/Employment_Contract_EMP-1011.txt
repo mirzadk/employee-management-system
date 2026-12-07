@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Rajiv Mehta (EMP-1011)
+This file is sample data created by the demo seeder.

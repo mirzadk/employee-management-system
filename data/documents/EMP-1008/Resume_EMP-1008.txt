@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Resume
+Employee: Grace Lindqvist (EMP-1008)
+This file is sample data created by the demo seeder.

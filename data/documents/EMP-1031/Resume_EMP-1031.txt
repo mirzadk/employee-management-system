@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Resume
+Employee: Victor Andersson (EMP-1031)
+This file is sample data created by the demo seeder.

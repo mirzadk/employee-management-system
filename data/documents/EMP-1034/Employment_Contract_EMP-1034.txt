@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Employment Contract
+Employee: Carlos Mendes (EMP-1034)
+This file is sample data created by the demo seeder.

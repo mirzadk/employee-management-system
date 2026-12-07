@@ -1,0 +1,4 @@
+DEMONSTRATION DOCUMENT (fictional)
+Resume
+Employee: Emily Walsh (EMP-1030)
+This file is sample data created by the demo seeder.
